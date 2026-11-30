@@ -46,3 +46,5 @@ Ou simplesmente:
 * Capacidade de inativar / reativar Operações de Mocks
 * Criação e controle de perfils de acesso aos Mocks
 * Capacidade de validação de "conditions" de cenários
+
+### Adicionando nova funcionalidade XYZ
